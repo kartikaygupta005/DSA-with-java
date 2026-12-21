@@ -13,20 +13,18 @@
  *     }
  * }
  */
-
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> res=new ArrayList<>();
-        inorder(root,res);
+        List<Integer> res = new ArrayList<>();
+        inorder(root , res);
         return res;
     }
-
-    private void inorder(TreeNode node, List<Integer> res) {
-        if(node==null)
+    private static void inorder(TreeNode root , List<Integer> res){
+        if(root == null){
             return;
-        
-        inorder(node.left, res);
-        res.add(node.val);
-        inorder(node.right, res);
+        }
+        inorder(root.left , res);
+        res.add(root.val);
+        inorder(root.right , res);
     }
 }
