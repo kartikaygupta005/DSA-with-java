@@ -15,16 +15,16 @@
  */
 class Solution {
     public List<Integer> postorderTraversal(TreeNode root) {
-        List<Integer> result = new ArrayList<>();
-        postorder(root, result);
-        return result ; 
+        List<Integer> result = new ArrayLiST<>();
+        postorder(root , res);
+        return res ;     
     }
-    public static void postorder(TreeNode root, List<Integer> result ){
-        if(root == null) {
-            return ; 
+    private static void postorder(TreeNode root , List<Integer> res){
+        if(root == null){
+            return;
         }
-        postorder(root.left ,result);
-        postorder(root.right , result );
-        result.add(root.val);
+        postorder(root.left , res);
+        postorder(root.right , res);
+        res.add(root.val);
     }
 }
